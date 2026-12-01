@@ -1,82 +1,82 @@
 {
-  "date": 20261120,
+  "date": 20261130,
   "data": [
     {
-      "sector": "Technology",
-      "bidVolume": 4746000600,
-      "offerVolume": 3049006900,
-      "count": 48
-    },
-    {
-      "sector": "Consumer Non-Cyclicals",
-      "bidVolume": 331777900,
-      "offerVolume": 208819600,
-      "count": 132
-    },
-    {
-      "sector": "Consumer Cyclicals",
-      "bidVolume": 175174900,
-      "offerVolume": 211473400,
-      "count": 161
-    },
-    {
-      "sector": "Energy",
-      "bidVolume": 126829900,
-      "offerVolume": 69132600,
-      "count": 91
-    },
-    {
-      "sector": "Infrastructures",
-      "bidVolume": 116094100,
-      "offerVolume": 18479400,
-      "count": 69
-    },
-    {
-      "sector": "Properties & Real Estate",
-      "bidVolume": 112134000,
-      "offerVolume": 190045600,
-      "count": 92
-    },
-    {
-      "sector": "Industrials",
-      "bidVolume": 73288200,
-      "offerVolume": 62938300,
-      "count": 68
-    },
-    {
-      "sector": "Financials",
-      "bidVolume": 72000900,
-      "offerVolume": 56979400,
-      "count": 105
-    },
-    {
       "sector": "Basic Materials",
-      "bidVolume": 53385500,
-      "offerVolume": 58607700,
+      "bidVolume": 990867100,
+      "offerVolume": 46351300,
       "count": 110
     },
     {
+      "sector": "Properties & Real Estate",
+      "bidVolume": 437637100,
+      "offerVolume": 209832900,
+      "count": 92
+    },
+    {
+      "sector": "Technology",
+      "bidVolume": 298527200,
+      "offerVolume": 2840157500,
+      "count": 48
+    },
+    {
       "sector": "Transportation & Logistic",
-      "bidVolume": 45074800,
-      "offerVolume": 160225300,
+      "bidVolume": 189924500,
+      "offerVolume": 181077100,
       "count": 40
     },
     {
+      "sector": "Consumer Cyclicals",
+      "bidVolume": 189173200,
+      "offerVolume": 114573800,
+      "count": 161
+    },
+    {
+      "sector": "Consumer Non-Cyclicals",
+      "bidVolume": 152208600,
+      "offerVolume": 292694000,
+      "count": 132
+    },
+    {
+      "sector": "Financials",
+      "bidVolume": 132802100,
+      "offerVolume": 173662600,
+      "count": 105
+    },
+    {
+      "sector": "Energy",
+      "bidVolume": 94413500,
+      "offerVolume": 142424700,
+      "count": 91
+    },
+    {
+      "sector": "Industrials",
+      "bidVolume": 92579000,
+      "offerVolume": 95839000,
+      "count": 68
+    },
+    {
+      "sector": "Infrastructures",
+      "bidVolume": 65173600,
+      "offerVolume": 26792300,
+      "count": 69
+    },
+    {
       "sector": "Healthcare",
-      "bidVolume": 4660500,
-      "offerVolume": 4335400,
+      "bidVolume": 8385600,
+      "offerVolume": 5970700,
       "count": 41
     },
     {
       "sector": "No Sector",
-      "bidVolume": 210700,
-      "offerVolume": 40000,
+      "bidVolume": 210000,
+      "offerVolume": 87000,
       "count": 1
     },
     {
       "sector": "CONSUMER GOODS INDUSTRY",
-      "bidVolume": 89200,
-      "offerVolume": 7900,
+      "bidVolume": 137100,
+      "offerVolume": 3900,
       "count": 1
     }
   ]

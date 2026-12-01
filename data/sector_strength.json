@@ -3,80 +3,80 @@
     {
       "sector": "CONSUMER GOODS INDUSTRY",
       "count": 1,
-      "averageMomentum": 61.47,
-      "score": 2.037
+      "averageMomentum": 55.05,
+      "score": 1.876
     },
     {
       "sector": "Transportation & Logistic",
       "count": 40,
-      "averageMomentum": 35.66,
-      "score": 1.391
+      "averageMomentum": 23.87,
+      "score": 1.097
     },
     {
       "sector": "Consumer Cyclicals",
       "count": 153,
-      "averageMomentum": 20.77,
-      "score": 1.019
+      "averageMomentum": 19.46,
+      "score": 0.987
     },
     {
       "sector": "Basic Materials",
       "count": 109,
-      "averageMomentum": 3.4,
-      "score": 0.585
+      "averageMomentum": 0.52,
+      "score": 0.513
     },
     {
       "sector": "Consumer Non-Cyclicals",
       "count": 130,
-      "averageMomentum": -1.21,
-      "score": 0.47
+      "averageMomentum": -2.45,
+      "score": 0.439
     },
     {
       "sector": "Energy",
       "count": 90,
-      "averageMomentum": -2.97,
-      "score": 0.426
+      "averageMomentum": -4.86,
+      "score": 0.379
     },
     {
       "sector": "Financials",
       "count": 104,
-      "averageMomentum": -6.21,
-      "score": 0.345
+      "averageMomentum": -6.85,
+      "score": 0.329
     },
     {
       "sector": "Healthcare",
       "count": 38,
-      "averageMomentum": -9.15,
-      "score": 0.271
-    },
-    {
-      "sector": "No Sector",
-      "count": 1,
-      "averageMomentum": -11.5,
-      "score": 0.212
+      "averageMomentum": -7.41,
+      "score": 0.315
     },
     {
       "sector": "Industrials",
       "count": 66,
-      "averageMomentum": -13.37,
-      "score": 0.166
-    },
-    {
-      "sector": "Properties & Real Estate",
-      "count": 90,
-      "averageMomentum": -14.51,
-      "score": 0.137
+      "averageMomentum": -11.96,
+      "score": 0.201
     },
     {
       "sector": "Infrastructures",
       "count": 68,
-      "averageMomentum": -14.59,
-      "score": 0.135
+      "averageMomentum": -14.39,
+      "score": 0.14
+    },
+    {
+      "sector": "No Sector",
+      "count": 1,
+      "averageMomentum": -16.95,
+      "score": 0.076
+    },
+    {
+      "sector": "Properties & Real Estate",
+      "count": 90,
+      "averageMomentum": -17.63,
+      "score": 0.059
     },
     {
       "sector": "Technology",
       "count": 45,
-      "averageMomentum": -17.39,
-      "score": 0.065
+      "averageMomentum": -18.73,
+      "score": 0.032
     }
   ]
 }
