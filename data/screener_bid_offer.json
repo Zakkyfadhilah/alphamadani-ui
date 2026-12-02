@@ -1,83 +1,83 @@
 {
-  "date": 20261130,
+  "date": 20261201,
   "data": [
     {
-      "sector": "Basic Materials",
-      "bidVolume": 990867100,
-      "offerVolume": 46351300,
-      "count": 110
-    },
-    {
-      "sector": "Properties & Real Estate",
-      "bidVolume": 437637100,
-      "offerVolume": 209832900,
-      "count": 92
-    },
-    {
-      "sector": "Technology",
-      "bidVolume": 298527200,
-      "offerVolume": 2840157500,
-      "count": 48
-    },
-    {
       "sector": "Transportation & Logistic",
-      "bidVolume": 189924500,
-      "offerVolume": 181077100,
+      "bidVolume": 0,
+      "offerVolume": 0,
       "count": 40
     },
     {
-      "sector": "Consumer Cyclicals",
-      "bidVolume": 189173200,
-      "offerVolume": 114573800,
-      "count": 161
+      "sector": "Technology",
+      "bidVolume": 0,
+      "offerVolume": 0,
+      "count": 48
     },
     {
-      "sector": "Consumer Non-Cyclicals",
-      "bidVolume": 152208600,
-      "offerVolume": 292694000,
-      "count": 132
+      "sector": "Properties & Real Estate",
+      "bidVolume": 0,
+      "offerVolume": 0,
+      "count": 92
+    },
+    {
+      "sector": "No Sector",
+      "bidVolume": 0,
+      "offerVolume": 0,
+      "count": 1
+    },
+    {
+      "sector": "Infrastructures",
+      "bidVolume": 0,
+      "offerVolume": 0,
+      "count": 69
+    },
+    {
+      "sector": "Industrials",
+      "bidVolume": 0,
+      "offerVolume": 0,
+      "count": 68
+    },
+    {
+      "sector": "Healthcare",
+      "bidVolume": 0,
+      "offerVolume": 0,
+      "count": 41
     },
     {
       "sector": "Financials",
-      "bidVolume": 132802100,
-      "offerVolume": 173662600,
+      "bidVolume": 0,
+      "offerVolume": 0,
       "count": 105
     },
     {
       "sector": "Energy",
-      "bidVolume": 94413500,
-      "offerVolume": 142424700,
+      "bidVolume": 0,
+      "offerVolume": 0,
       "count": 91
     },
     {
-      "sector": "Industrials",
-      "bidVolume": 92579000,
-      "offerVolume": 95839000,
-      "count": 68
+      "sector": "Consumer Non-Cyclicals",
+      "bidVolume": 0,
+      "offerVolume": 0,
+      "count": 132
     },
     {
-      "sector": "Infrastructures",
-      "bidVolume": 65173600,
-      "offerVolume": 26792300,
-      "count": 69
-    },
-    {
-      "sector": "Healthcare",
-      "bidVolume": 8385600,
-      "offerVolume": 5970700,
-      "count": 41
-    },
-    {
-      "sector": "No Sector",
-      "bidVolume": 210000,
-      "offerVolume": 87000,
-      "count": 1
+      "sector": "Consumer Cyclicals",
+      "bidVolume": 0,
+      "offerVolume": 0,
+      "count": 161
     },
     {
       "sector": "CONSUMER GOODS INDUSTRY",
-      "bidVolume": 137100,
-      "offerVolume": 3900,
+      "bidVolume": 0,
+      "offerVolume": 0,
       "count": 1
+    },
+    {
+      "sector": "Basic Materials",
+      "bidVolume": 0,
+      "offerVolume": 0,
+      "count": 110
     }
   ]
 }

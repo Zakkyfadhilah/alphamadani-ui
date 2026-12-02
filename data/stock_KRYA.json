@@ -38,26 +38,26 @@
     "subsidiaries": []
   },
   "quote": {
-    "price": 41.0,
+    "price": 43.0,
     "previous": 41.0,
-    "change": 0.0,
-    "percent": 0.0,
-    "volume": 3348900,
-    "turnover": 136978500.0,
-    "frequency": 227,
+    "change": 2.0,
+    "percent": 4.88,
+    "volume": 8478600,
+    "turnover": 364579800.0,
+    "frequency": 0,
     "support": 41,
     "resistance": 44,
     "marketCap": 71549569382.0
   },
   "bandarmologi": {
-    "foreignNet1D": 610200,
+    "foreignNet1D": 0,
     "foreignNet1W": 610200,
     "foreignNet1M": -2877800,
-    "foreignNet60D": 259700,
-    "foreignNet3M": 10723000,
-    "bidVolume": 7899000,
-    "offerVolume": 2248800,
-    "bidOfferRatio": 3.51,
+    "foreignNet60D": -1738400,
+    "foreignNet3M": 13346400,
+    "bidVolume": 0,
+    "offerVolume": 0,
+    "bidOfferRatio": 1.0,
     "negoVolume": 0,
     "negoValue": 0.0
   },
@@ -79,25 +79,6 @@
   "chart": {
     "candles": [
       {
-        "date": 1781110800000,
-        "dateStr": "11 Jun 2026",
-        "open": 57.0,
-        "high": 59.0,
-        "low": 54.0,
-        "close": 56.0,
-        "volume": 31856000,
-        "value": 1794682100.0,
-        "foreignNet": -2623400,
-        "bidVolume": 2101600,
-        "offerVolume": 1595500,
-        "nonRegularVolume": 0,
-        "nonRegularValue": 0.0,
-        "ma20": 56,
-        "ma50": 56,
-        "rsi": 50.0,
-        "rsiSector": 50.0
-      },
-      {
         "date": 1781197200000,
         "dateStr": "12 Jun 2026",
         "open": 56.0,
@@ -111,8 +92,8 @@
         "offerVolume": 2774000,
         "nonRegularVolume": 0,
         "nonRegularValue": 0.0,
-        "ma20": 58,
-        "ma50": 58,
+        "ma20": 59,
+        "ma50": 59,
         "rsi": 50.0,
         "rsiSector": 50.0
       },
@@ -130,8 +111,8 @@
         "offerVolume": 987500,
         "nonRegularVolume": 0,
         "nonRegularValue": 0.0,
-        "ma20": 58,
-        "ma50": 58,
+        "ma20": 60,
+        "ma50": 60,
         "rsi": 50.0,
         "rsiSector": 50.0
       },
@@ -149,8 +130,8 @@
         "offerVolume": 2506900,
         "nonRegularVolume": 0,
         "nonRegularValue": 0.0,
-        "ma20": 60,
-        "ma50": 60,
+        "ma20": 61,
+        "ma50": 61,
         "rsi": 50.0,
         "rsiSector": 50.0
       },
@@ -206,8 +187,8 @@
         "offerVolume": 1770500,
         "nonRegularVolume": 0,
         "nonRegularValue": 0.0,
-        "ma20": 59,
-        "ma50": 59,
+        "ma20": 60,
+        "ma50": 60,
         "rsi": 44.12,
         "rsiSector": 47.35
       },
@@ -244,8 +225,8 @@
         "offerVolume": 137600,
         "nonRegularVolume": 0,
         "nonRegularValue": 0.0,
-        "ma20": 58,
-        "ma50": 58,
+        "ma20": 59,
+        "ma50": 59,
         "rsi": 48.39,
         "rsiSector": 49.28
       },
@@ -453,8 +434,8 @@
         "offerVolume": 3510300,
         "nonRegularVolume": 50,
         "nonRegularValue": 3750.0,
-        "ma20": 56,
-        "ma50": 56,
+        "ma20": 57,
+        "ma50": 57,
         "rsi": 46.15,
         "rsiSector": 48.27
       },
@@ -853,7 +834,7 @@
         "nonRegularVolume": 0,
         "nonRegularValue": 0.0,
         "ma20": 60,
-        "ma50": 58,
+        "ma50": 59,
         "rsi": 70.0,
         "rsiSector": 59.0
       },
@@ -1024,7 +1005,7 @@
         "nonRegularVolume": 0,
         "nonRegularValue": 0.0,
         "ma20": 62,
-        "ma50": 59,
+        "ma50": 60,
         "rsi": 68.75,
         "rsiSector": 58.44
       },
@@ -2357,6 +2338,25 @@
         "ma50": 46,
         "rsi": 50.0,
         "rsiSector": 50.0
+      },
+      {
+        "date": 1796058000000,
+        "dateStr": "01 Dec 2026",
+        "open": 41.0,
+        "high": 43.0,
+        "low": 41.0,
+        "close": 43.0,
+        "volume": 8478600,
+        "value": 364579800.0,
+        "foreignNet": 0,
+        "bidVolume": 0,
+        "offerVolume": 0,
+        "nonRegularVolume": 0,
+        "nonRegularValue": 0.0,
+        "ma20": 41,
+        "ma50": 45,
+        "rsi": 58.33,
+        "rsiSector": 53.75
       }
     ]
   }
