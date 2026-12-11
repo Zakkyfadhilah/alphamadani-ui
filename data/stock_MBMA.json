@@ -38,12 +38,12 @@
     "subsidiaries": []
   },
   "quote": {
-    "price": 386.0,
-    "previous": 396.0,
-    "change": -10.0,
-    "percent": -2.53,
-    "volume": 144518800,
-    "turnover": 55784256800.0,
+    "price": 390.0,
+    "previous": 386.0,
+    "change": 4.0,
+    "percent": 1.04,
+    "volume": 89075600,
+    "turnover": 34739484000.0,
     "frequency": 0,
     "support": 376,
     "resistance": 418,
@@ -52,9 +52,9 @@
   "bandarmologi": {
     "foreignNet1D": 0,
     "foreignNet1W": 0,
-    "foreignNet1M": 181572000,
-    "foreignNet60D": 148356900,
-    "foreignNet3M": -269996300,
+    "foreignNet1M": 163411800,
+    "foreignNet60D": 163766600,
+    "foreignNet3M": -261727200,
     "bidVolume": 0,
     "offerVolume": 0,
     "bidOfferRatio": 1.0,
@@ -161,25 +161,6 @@
   "chart": {
     "candles": [
       {
-        "date": 1782147600000,
-        "dateStr": "23 Jun 2026",
-        "open": 505.0,
-        "high": 535.0,
-        "low": 498.0,
-        "close": 535.0,
-        "volume": 147119600,
-        "value": 76235719700.0,
-        "foreignNet": -8269100,
-        "bidVolume": 389500,
-        "offerVolume": 1298000,
-        "nonRegularVolume": 0,
-        "nonRegularValue": 0.0,
-        "ma20": 535,
-        "ma50": 535,
-        "rsi": 61.6,
-        "rsiSector": 55.22
-      },
-      {
         "date": 1782234000000,
         "dateStr": "24 Jun 2026",
         "open": 525.0,
@@ -193,8 +174,8 @@
         "offerVolume": 261700,
         "nonRegularVolume": 0,
         "nonRegularValue": 0.0,
-        "ma20": 514,
-        "ma50": 514,
+        "ma20": 492,
+        "ma50": 492,
         "rsi": 58.7,
         "rsiSector": 53.91
       },
@@ -212,8 +193,8 @@
         "offerVolume": 245000,
         "nonRegularVolume": 56,
         "nonRegularValue": 27656.0,
-        "ma20": 511,
-        "ma50": 511,
+        "ma20": 498,
+        "ma50": 498,
         "rsi": 63.18,
         "rsiSector": 55.93
       },
@@ -231,8 +212,8 @@
         "offerVolume": 1668900,
         "nonRegularVolume": 35,
         "nonRegularValue": 17150.0,
-        "ma20": 507,
-        "ma50": 507,
+        "ma20": 498,
+        "ma50": 498,
         "rsi": 60.92,
         "rsiSector": 54.91
       },
@@ -250,8 +231,8 @@
         "offerVolume": 200400,
         "nonRegularVolume": 0,
         "nonRegularValue": 0.0,
-        "ma20": 504,
-        "ma50": 504,
+        "ma20": 497,
+        "ma50": 497,
         "rsi": 59.64,
         "rsiSector": 54.34
       },
@@ -269,8 +250,8 @@
         "offerVolume": 712300,
         "nonRegularVolume": 0,
         "nonRegularValue": 0.0,
-        "ma20": 497,
-        "ma50": 497,
+        "ma20": 490,
+        "ma50": 490,
         "rsi": 51.99,
         "rsiSector": 50.9
       },
@@ -288,8 +269,8 @@
         "offerVolume": 700400,
         "nonRegularVolume": 75,
         "nonRegularValue": 37875.0,
-        "ma20": 499,
-        "ma50": 499,
+        "ma20": 493,
+        "ma50": 493,
         "rsi": 55.79,
         "rsiSector": 52.61
       },
@@ -307,8 +288,8 @@
         "offerVolume": 2998000,
         "nonRegularVolume": 60000000,
         "nonRegularValue": 24000000000.0,
-        "ma20": 502,
-        "ma50": 502,
+        "ma20": 497,
+        "ma50": 497,
         "rsi": 61.46,
         "rsiSector": 55.16
       },
@@ -326,8 +307,8 @@
         "offerVolume": 5976100,
         "nonRegularVolume": 0,
         "nonRegularValue": 0.0,
-        "ma20": 504,
-        "ma50": 504,
+        "ma20": 500,
+        "ma50": 500,
         "rsi": 56.79,
         "rsiSector": 53.06
       },
@@ -345,8 +326,8 @@
         "offerVolume": 954000,
         "nonRegularVolume": 71,
         "nonRegularValue": 36210.0,
-        "ma20": 504,
-        "ma50": 504,
+        "ma20": 501,
+        "ma50": 501,
         "rsi": 50.0,
         "rsiSector": 50.0
       },
@@ -364,8 +345,8 @@
         "offerVolume": 1469400,
         "nonRegularVolume": 0,
         "nonRegularValue": 0.0,
-        "ma20": 505,
-        "ma50": 505,
+        "ma20": 502,
+        "ma50": 502,
         "rsi": 49.03,
         "rsiSector": 49.56
       },
@@ -383,8 +364,8 @@
         "offerVolume": 133100,
         "nonRegularVolume": 8,
         "nonRegularValue": 3824.0,
-        "ma20": 503,
-        "ma50": 503,
+        "ma20": 500,
+        "ma50": 500,
         "rsi": 39.41,
         "rsiSector": 45.23
       },
@@ -402,8 +383,8 @@
         "offerVolume": 113800,
         "nonRegularVolume": 1418000000,
         "nonRegularValue": 677804000000.0,
-        "ma20": 502,
-        "ma50": 502,
+        "ma20": 499,
+        "ma50": 499,
         "rsi": 42.2,
         "rsiSector": 46.49
       },
@@ -421,8 +402,8 @@
         "offerVolume": 303100,
         "nonRegularVolume": 17,
         "nonRegularValue": 8432.0,
-        "ma20": 502,
-        "ma50": 502,
+        "ma20": 499,
+        "ma50": 499,
         "rsi": 47.79,
         "rsiSector": 49.01
       },
@@ -440,8 +421,8 @@
         "offerVolume": 4157200,
         "nonRegularVolume": 0,
         "nonRegularValue": 0.0,
-        "ma20": 501,
-        "ma50": 501,
+        "ma20": 499,
+        "ma50": 499,
         "rsi": 42.22,
         "rsiSector": 46.5
       },
@@ -459,8 +440,8 @@
         "offerVolume": 3539600,
         "nonRegularVolume": 74,
         "nonRegularValue": 37740.0,
-        "ma20": 502,
-        "ma50": 502,
+        "ma20": 500,
+        "ma50": 500,
         "rsi": 54.69,
         "rsiSector": 52.11
       },
@@ -478,8 +459,8 @@
         "offerVolume": 2432800,
         "nonRegularVolume": 0,
         "nonRegularValue": 0.0,
-        "ma20": 503,
-        "ma50": 503,
+        "ma20": 501,
+        "ma50": 501,
         "rsi": 53.97,
         "rsiSector": 51.79
       },
@@ -497,8 +478,8 @@
         "offerVolume": 3526500,
         "nonRegularVolume": 0,
         "nonRegularValue": 0.0,
-        "ma20": 504,
-        "ma50": 504,
+        "ma20": 502,
+        "ma50": 502,
         "rsi": 57.84,
         "rsiSector": 53.53
       },
@@ -516,8 +497,8 @@
         "offerVolume": 10813400,
         "nonRegularVolume": 0,
         "nonRegularValue": 0.0,
-        "ma20": 505,
-        "ma50": 505,
+        "ma20": 503,
+        "ma50": 503,
         "rsi": 55.44,
         "rsiSector": 52.45
       },
@@ -535,8 +516,8 @@
         "offerVolume": 2362400,
         "nonRegularVolume": 12060000,
         "nonRegularValue": 5427000000.0,
-        "ma20": 506,
-        "ma50": 506,
+        "ma20": 504,
+        "ma50": 504,
         "rsi": 68.42,
         "rsiSector": 58.29
       },
@@ -555,7 +536,7 @@
         "nonRegularVolume": 0,
         "nonRegularValue": 0.0,
         "ma20": 506,
-        "ma50": 507,
+        "ma50": 506,
         "rsi": 60.87,
         "rsiSector": 54.89
       },
@@ -574,7 +555,7 @@
         "nonRegularVolume": 77,
         "nonRegularValue": 41195.0,
         "ma20": 508,
-        "ma50": 509,
+        "ma50": 507,
         "rsi": 55.64,
         "rsiSector": 52.54
       },
@@ -593,7 +574,7 @@
         "nonRegularVolume": 905400,
         "nonRegularValue": 507024000.0,
         "ma20": 510,
-        "ma50": 510,
+        "ma50": 509,
         "rsi": 55.64,
         "rsiSector": 52.54
       },
@@ -612,7 +593,7 @@
         "nonRegularVolume": 100000,
         "nonRegularValue": 53500000.0,
         "ma20": 510,
-        "ma50": 510,
+        "ma50": 509,
         "rsi": 48.37,
         "rsiSector": 49.27
       },
@@ -631,7 +612,7 @@
         "nonRegularVolume": 56,
         "nonRegularValue": 28280.0,
         "ma20": 511,
-        "ma50": 509,
+        "ma50": 508,
         "rsi": 48.37,
         "rsiSector": 49.27
       },
@@ -650,7 +631,7 @@
         "nonRegularVolume": 5000000,
         "nonRegularValue": 2750000000.0,
         "ma20": 512,
-        "ma50": 509,
+        "ma50": 508,
         "rsi": 56.92,
         "rsiSector": 53.11
       },
@@ -669,7 +650,7 @@
         "nonRegularVolume": 148000,
         "nonRegularValue": 77700000.0,
         "ma20": 511,
-        "ma50": 508,
+        "ma50": 507,
         "rsi": 44.44,
         "rsiSector": 47.5
       },
@@ -688,7 +669,7 @@
         "nonRegularVolume": 3280900,
         "nonRegularValue": 1345169000.0,
         "ma20": 509,
-        "ma50": 507,
+        "ma50": 506,
         "rsi": 47.69,
         "rsiSector": 48.96
       },
@@ -707,7 +688,7 @@
         "nonRegularVolume": 131,
         "nonRegularValue": 66155.0,
         "ma20": 509,
-        "ma50": 507,
+        "ma50": 506,
         "rsi": 51.77,
         "rsiSector": 50.8
       },
@@ -726,7 +707,7 @@
         "nonRegularVolume": 5000217,
         "nonRegularValue": 2675112225.0,
         "ma20": 509,
-        "ma50": 507,
+        "ma50": 506,
         "rsi": 51.77,
         "rsiSector": 50.8
       },
@@ -745,7 +726,7 @@
         "nonRegularVolume": 800000,
         "nonRegularValue": 412000000.0,
         "ma20": 511,
-        "ma50": 509,
+        "ma50": 508,
         "rsi": 57.76,
         "rsiSector": 53.49
       },
@@ -764,7 +745,7 @@
         "nonRegularVolume": 15437500,
         "nonRegularValue": 8471000000.0,
         "ma20": 514,
-        "ma50": 510,
+        "ma50": 509,
         "rsi": 57.76,
         "rsiSector": 53.49
       },
@@ -783,7 +764,7 @@
         "nonRegularVolume": 4619200,
         "nonRegularValue": 2451321000.0,
         "ma20": 516,
-        "ma50": 511,
+        "ma50": 510,
         "rsi": 54.39,
         "rsiSector": 51.98
       },
@@ -802,7 +783,7 @@
         "nonRegularVolume": 28,
         "nonRegularValue": 15680.0,
         "ma20": 519,
-        "ma50": 512,
+        "ma50": 511,
         "rsi": 56.91,
         "rsiSector": 53.11
       },
@@ -821,7 +802,7 @@
         "nonRegularVolume": 0,
         "nonRegularValue": 0.0,
         "ma20": 521,
-        "ma50": 513,
+        "ma50": 512,
         "rsi": 51.46,
         "rsiSector": 50.66
       },
@@ -878,7 +859,7 @@
         "nonRegularVolume": 3100,
         "nonRegularValue": 1689500.0,
         "ma20": 523,
-        "ma50": 514,
+        "ma50": 513,
         "rsi": 51.18,
         "rsiSector": 50.53
       },
@@ -973,7 +954,7 @@
         "nonRegularVolume": 0,
         "nonRegularValue": 0.0,
         "ma20": 524,
-        "ma50": 517,
+        "ma50": 516,
         "rsi": 62.0,
         "rsiSector": 55.4
       },
@@ -992,7 +973,7 @@
         "nonRegularVolume": 0,
         "nonRegularValue": 0.0,
         "ma20": 527,
-        "ma50": 518,
+        "ma50": 517,
         "rsi": 60.42,
         "rsiSector": 54.69
       },
@@ -1068,7 +1049,7 @@
         "nonRegularVolume": 3451376700,
         "nonRegularValue": 1915514068440.0,
         "ma20": 540,
-        "ma50": 521,
+        "ma50": 520,
         "rsi": 50.0,
         "rsiSector": 50.0
       },
@@ -2439,6 +2420,25 @@
         "ma50": 370,
         "rsi": 73.91,
         "rsiSector": 60.76
+      },
+      {
+        "date": 1796835600000,
+        "dateStr": "10 Dec 2026",
+        "open": 398.0,
+        "high": 398.0,
+        "low": 382.0,
+        "close": 390.0,
+        "volume": 89075600,
+        "value": 34739484000.0,
+        "foreignNet": 0,
+        "bidVolume": 0,
+        "offerVolume": 0,
+        "nonRegularVolume": 0,
+        "nonRegularValue": 0.0,
+        "ma20": 361,
+        "ma50": 368,
+        "rsi": 66.2,
+        "rsiSector": 57.29
       }
     ]
   }
