@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "timestamp": 1797609461,
-  "server_time_wib": "2026-12-18 22:57:41 WIB",
+  "timestamp": 1797881071,
+  "server_time_wib": "2026-12-22 02:24:31 WIB",
   "market_status": "CLOSED",
   "is_open": false,
   "poll_interval_sec": 60,
@@ -619,78 +619,6 @@
       "value": 0.0,
       "date": "1796662800000"
     },
-    "ABDA": {
-      "code": "ABDA",
-      "price": 4600.0,
-      "previous": 4630.0,
-      "change": -30.0,
-      "change_pct": -0.65,
-      "high": 4620.0,
-      "low": 4600.0,
-      "volume": 4300,
-      "value": 19780000.0,
-      "date": "1797440400000"
-    },
-    "AMFG": {
-      "code": "AMFG",
-      "price": 3230.0,
-      "previous": 3240.0,
-      "change": -10.0,
-      "change_pct": -0.31,
-      "high": 3240.0,
-      "low": 3220.0,
-      "volume": 7300,
-      "value": 23579000.0,
-      "date": "1797440400000"
-    },
-    "DCII": {
-      "code": "DCII",
-      "price": 123000.0,
-      "previous": 123000.0,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "high": 123000.0,
-      "low": 122800.0,
-      "volume": 400,
-      "value": 49200000.0,
-      "date": "1797440400000"
-    },
-    "FAPA": {
-      "code": "FAPA",
-      "price": 7150.0,
-      "previous": 7150.0,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "high": 7150.0,
-      "low": 7075.0,
-      "volume": 600,
-      "value": 4290000.0,
-      "date": "1797440400000"
-    },
-    "MAPB": {
-      "code": "MAPB",
-      "price": 905.0,
-      "previous": 950.0,
-      "change": -45.0,
-      "change_pct": -4.74,
-      "high": 990.0,
-      "low": 885.0,
-      "volume": 1300,
-      "value": 1176500.0,
-      "date": "1797440400000"
-    },
-    "SFAN": {
-      "code": "SFAN",
-      "price": 1960.0,
-      "previous": 1950.0,
-      "change": 10.0,
-      "change_pct": 0.51,
-      "high": 1960.0,
-      "low": 1960.0,
-      "volume": 100,
-      "value": 196000.0,
-      "date": "1797440400000"
-    },
     "AADI": {
       "code": "AADI",
       "price": 9250.0,
@@ -714,18 +642,6 @@
       "volume": 391100,
       "value": 3686117500.0,
       "date": "1797526800000"
-    },
-    "ABBA": {
-      "code": "ABBA",
-      "price": 30.0,
-      "previous": 30.0,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "high": 30.0,
-      "low": 30.0,
-      "volume": 0,
-      "value": 0.0,
-      "date": "1797440400000"
     },
     "ABMM": {
       "code": "ABMM",
@@ -775,18 +691,6 @@
       "value": 264884600.0,
       "date": "1797526800000"
     },
-    "ADCP": {
-      "code": "ADCP",
-      "price": 50.0,
-      "previous": 50.0,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "high": 50.0,
-      "low": 50.0,
-      "volume": 0,
-      "value": 0.0,
-      "date": "1797440400000"
-    },
     "ADES": {
       "code": "ADES",
       "price": 28800.0,
@@ -798,18 +702,6 @@
       "volume": 2900,
       "value": 83520000.0,
       "date": "1797526800000"
-    },
-    "ADHI": {
-      "code": "ADHI",
-      "price": 133.0,
-      "previous": 133.0,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "high": 133.0,
-      "low": 133.0,
-      "volume": 0,
-      "value": 0.0,
-      "date": "1797440400000"
     },
     "ADMF": {
       "code": "ADMF",
@@ -1038,30 +930,6 @@
       "volume": 256500,
       "value": 764370000.0,
       "date": "1797526800000"
-    },
-    "ALMI": {
-      "code": "ALMI",
-      "price": 74.0,
-      "previous": 74.0,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "high": 74.0,
-      "low": 74.0,
-      "volume": 0,
-      "value": 0.0,
-      "date": "1797440400000"
-    },
-    "ALTO": {
-      "code": "ALTO",
-      "price": 18.0,
-      "previous": 18.0,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "high": 18.0,
-      "low": 18.0,
-      "volume": 0,
-      "value": 0.0,
-      "date": "1797440400000"
     },
     "AMAG": {
       "code": "AMAG",
@@ -1303,18 +1171,6 @@
       "value": 49450000.0,
       "date": "1797526800000"
     },
-    "ARKA": {
-      "code": "ARKA",
-      "price": 22.0,
-      "previous": 22.0,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "high": 22.0,
-      "low": 22.0,
-      "volume": 0,
-      "value": 0.0,
-      "date": "1797440400000"
-    },
     "ARKO": {
       "code": "ARKO",
       "price": 1155.0,
@@ -1350,18 +1206,6 @@
       "volume": 1600,
       "value": 3160000.0,
       "date": "1797526800000"
-    },
-    "ARTI": {
-      "code": "ARTI",
-      "price": 2.0,
-      "previous": 2.0,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "high": 2.0,
-      "low": 2.0,
-      "volume": 0,
-      "value": 0.0,
-      "date": "1797440400000"
     },
     "ARTO": {
       "code": "ARTO",
@@ -1771,18 +1615,6 @@
       "value": 29996400.0,
       "date": "1797526800000"
     },
-    "BATA": {
-      "code": "BATA",
-      "price": 59.0,
-      "previous": 59.0,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "high": 59.0,
-      "low": 59.0,
-      "volume": 0,
-      "value": 0.0,
-      "date": "1797440400000"
-    },
     "BATR": {
       "code": "BATR",
       "price": 87.0,
@@ -2023,18 +1855,6 @@
       "value": 5080600000.0,
       "date": "1797526800000"
     },
-    "BEBS": {
-      "code": "BEBS",
-      "price": 5.0,
-      "previous": 5.0,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "high": 5.0,
-      "low": 5.0,
-      "volume": 0,
-      "value": 0.0,
-      "date": "1797440400000"
-    },
     "BEEF": {
       "code": "BEEF",
       "price": 320.0,
@@ -2143,18 +1963,6 @@
       "value": 365962400.0,
       "date": "1797526800000"
     },
-    "BHAT": {
-      "code": "BHAT",
-      "price": 1770.0,
-      "previous": 1770.0,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "high": 1770.0,
-      "low": 1770.0,
-      "volume": 0,
-      "value": 0.0,
-      "date": "1797440400000"
-    },
     "BHIT": {
       "code": "BHIT",
       "price": 15.0,
@@ -2167,18 +1975,6 @@
       "value": 514336500.0,
       "date": "1797526800000"
     },
-    "BIKA": {
-      "code": "BIKA",
-      "price": 55.0,
-      "previous": 55.0,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "high": 55.0,
-      "low": 55.0,
-      "volume": 0,
-      "value": 0.0,
-      "date": "1797440400000"
-    },
     "BIKE": {
       "code": "BIKE",
       "price": 4700.0,
@@ -2190,18 +1986,6 @@
       "volume": 269200,
       "value": 1265240000.0,
       "date": "1797526800000"
-    },
-    "BIMA": {
-      "code": "BIMA",
-      "price": 82.0,
-      "previous": 82.0,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "high": 82.0,
-      "low": 82.0,
-      "volume": 0,
-      "value": 0.0,
-      "date": "1797440400000"
     },
     "BINA": {
       "code": "BINA",
@@ -2803,18 +2587,6 @@
       "value": 192000.0,
       "date": "1797526800000"
     },
-    "BTPN": {
-      "code": "BTPN",
-      "price": 2340.0,
-      "previous": 2340.0,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "high": 2340.0,
-      "low": 2340.0,
-      "volume": 0,
-      "value": 0.0,
-      "date": "1797440400000"
-    },
     "BTPS": {
       "code": "BTPS",
       "price": 1085.0,
@@ -2971,18 +2743,6 @@
       "value": 15036800.0,
       "date": "1797526800000"
     },
-    "CANI": {
-      "code": "CANI",
-      "price": 135.0,
-      "previous": 135.0,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "high": 135.0,
-      "low": 135.0,
-      "volume": 0,
-      "value": 0.0,
-      "date": "1797440400000"
-    },
     "CARE": {
       "code": "CARE",
       "price": 392.0,
@@ -3005,6 +2765,246 @@
       "low": 81.0,
       "volume": 169300,
       "value": 14051900.0,
+      "date": "1797526800000"
+    },
+    "CASA": {
+      "code": "CASA",
+      "price": 1875.0,
+      "previous": 1875.0,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "high": 1925.0,
+      "low": 1860.0,
+      "volume": 276100,
+      "value": 517687500.0,
+      "date": "1797526800000"
+    },
+    "CASH": {
+      "code": "CASH",
+      "price": 148.0,
+      "previous": 157.0,
+      "change": -9.0,
+      "change_pct": -5.73,
+      "high": 159.0,
+      "low": 145.0,
+      "volume": 682200,
+      "value": 100965600.0,
+      "date": "1797526800000"
+    },
+    "CASS": {
+      "code": "CASS",
+      "price": 1785.0,
+      "previous": 1780.0,
+      "change": 5.0,
+      "change_pct": 0.28,
+      "high": 1800.0,
+      "low": 1785.0,
+      "volume": 30800,
+      "value": 54978000.0,
+      "date": "1797526800000"
+    },
+    "CBDK": {
+      "code": "CBDK",
+      "price": 2230.0,
+      "previous": 2270.0,
+      "change": -40.0,
+      "change_pct": -1.76,
+      "high": 2300.0,
+      "low": 2220.0,
+      "volume": 453100,
+      "value": 1010413000.0,
+      "date": "1797526800000"
+    },
+    "CBPE": {
+      "code": "CBPE",
+      "price": 332.0,
+      "previous": 342.0,
+      "change": -10.0,
+      "change_pct": -2.92,
+      "high": 348.0,
+      "low": 330.0,
+      "volume": 2300,
+      "value": 763600.0,
+      "date": "1797526800000"
+    },
+    "CBRE": {
+      "code": "CBRE",
+      "price": 260.0,
+      "previous": 260.0,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "high": 260.0,
+      "low": 260.0,
+      "volume": 963700,
+      "value": 250562000.0,
+      "date": "1797526800000"
+    },
+    "CBUT": {
+      "code": "CBUT",
+      "price": 810.0,
+      "previous": 810.0,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "high": 810.0,
+      "low": 770.0,
+      "volume": 59200,
+      "value": 47952000.0,
+      "date": "1797526800000"
+    },
+    "CCSI": {
+      "code": "CCSI",
+      "price": 266.0,
+      "previous": 264.0,
+      "change": 2.0,
+      "change_pct": 0.76,
+      "high": 268.0,
+      "low": 256.0,
+      "volume": 112200,
+      "value": 29845200.0,
+      "date": "1797526800000"
+    },
+    "CDIA": {
+      "code": "CDIA",
+      "price": 324.0,
+      "previous": 330.0,
+      "change": -6.0,
+      "change_pct": -1.82,
+      "high": 342.0,
+      "low": 322.0,
+      "volume": 24060500,
+      "value": 7795602000.0,
+      "date": "1797526800000"
+    },
+    "CEKA": {
+      "code": "CEKA",
+      "price": 2110.0,
+      "previous": 2100.0,
+      "change": 10.0,
+      "change_pct": 0.48,
+      "high": 2120.0,
+      "low": 2090.0,
+      "volume": 10400,
+      "value": 21944000.0,
+      "date": "1797526800000"
+    },
+    "CENT": {
+      "code": "CENT",
+      "price": 68.0,
+      "previous": 66.0,
+      "change": 2.0,
+      "change_pct": 3.03,
+      "high": 69.0,
+      "low": 65.0,
+      "volume": 1723900,
+      "value": 117225200.0,
+      "date": "1797526800000"
+    },
+    "CFIN": {
+      "code": "CFIN",
+      "price": 324.0,
+      "previous": 322.0,
+      "change": 2.0,
+      "change_pct": 0.62,
+      "high": 326.0,
+      "low": 320.0,
+      "volume": 2775900,
+      "value": 899391600.0,
+      "date": "1797526800000"
+    },
+    "CGAS": {
+      "code": "CGAS",
+      "price": 112.0,
+      "previous": 112.0,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "high": 115.0,
+      "low": 111.0,
+      "volume": 1474300,
+      "value": 165121600.0,
+      "date": "1797526800000"
+    },
+    "CHEK": {
+      "code": "CHEK",
+      "price": 121.0,
+      "previous": 120.0,
+      "change": 1.0,
+      "change_pct": 0.83,
+      "high": 122.0,
+      "low": 118.0,
+      "volume": 504000,
+      "value": 60984000.0,
+      "date": "1797526800000"
+    },
+    "CHEM": {
+      "code": "CHEM",
+      "price": 45.0,
+      "previous": 44.0,
+      "change": 1.0,
+      "change_pct": 2.27,
+      "high": 45.0,
+      "low": 43.0,
+      "volume": 868200,
+      "value": 39069000.0,
+      "date": "1797526800000"
+    },
+    "CHIP": {
+      "code": "CHIP",
+      "price": 680.0,
+      "previous": 680.0,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "high": 700.0,
+      "low": 675.0,
+      "volume": 49600,
+      "value": 33728000.0,
+      "date": "1797526800000"
+    },
+    "CINT": {
+      "code": "CINT",
+      "price": 173.0,
+      "previous": 175.0,
+      "change": -2.0,
+      "change_pct": -1.14,
+      "high": 177.0,
+      "low": 172.0,
+      "volume": 87200,
+      "value": 15085600.0,
+      "date": "1797526800000"
+    },
+    "CITA": {
+      "code": "CITA",
+      "price": 2960.0,
+      "previous": 2850.0,
+      "change": 110.0,
+      "change_pct": 3.86,
+      "high": 3020.0,
+      "low": 2860.0,
+      "volume": 310800,
+      "value": 919968000.0,
+      "date": "1797526800000"
+    },
+    "CITY": {
+      "code": "CITY",
+      "price": 127.0,
+      "previous": 131.0,
+      "change": -4.0,
+      "change_pct": -3.05,
+      "high": 131.0,
+      "low": 127.0,
+      "volume": 1402900,
+      "value": 178168300.0,
+      "date": "1797526800000"
+    },
+    "CLAY": {
+      "code": "CLAY",
+      "price": 2900.0,
+      "previous": 2900.0,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "high": 2900.0,
+      "low": 2890.0,
+      "volume": 10300,
+      "value": 29870000.0,
       "date": "1797526800000"
     }
   }
