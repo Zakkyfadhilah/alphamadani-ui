@@ -3,7 +3,7 @@
   "totalCount": 626,
   "limit": 100,
   "offset": 0,
-  "serverTimestamp": "2026-12-23T23:53:10.410718",
+  "serverTimestamp": "2026-12-24T23:48:14.475287",
   "data": [
     {
       "code": "SSMS",
@@ -1562,8 +1562,8 @@
       "der": 1.1,
       "week26PC": 39.67611336032389,
       "week52PC": 0.0,
-      "value": 21127500.0,
-      "volume": 31300,
+      "value": 0.0,
+      "volume": 0,
       "changePct": 39.67611336032389,
       "compositePercentile": 55.8
     },
