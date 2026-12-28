@@ -1,9 +1,9 @@
 {
-  "date": 20261223,
+  "date": 20261228,
   "totalCount": 626,
   "limit": 100,
   "offset": 0,
-  "serverTimestamp": "2026-12-25T23:50:22.505177",
+  "serverTimestamp": "2026-12-29T03:19:16.671632",
   "data": [
     {
       "code": "SSMS",
@@ -1562,8 +1562,8 @@
       "der": 1.1,
       "week26PC": 39.67611336032389,
       "week52PC": 0.0,
-      "value": 0.0,
-      "volume": 0,
+      "value": 17952000.0,
+      "volume": 26400,
       "changePct": 39.67611336032389,
       "compositePercentile": 55.8
     },
