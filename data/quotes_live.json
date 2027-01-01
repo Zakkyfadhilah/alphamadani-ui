@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "timestamp": 1798738229,
-  "server_time_wib": "2027-01-01 00:30:29 WIB",
+  "timestamp": 1798825401,
+  "server_time_wib": "2027-01-02 00:43:21 WIB",
   "market_status": "CLOSED",
   "is_open": false,
   "poll_interval_sec": 60,
